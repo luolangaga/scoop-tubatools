@@ -17,4 +17,5 @@ jobs:
         uses: ScoopInstaller/GithubActions@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SPECIAL_SNOWFLAKES: 'tubatool'
           SKIP_UPDATED: '1'
